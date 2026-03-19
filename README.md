@@ -4,7 +4,7 @@
 
 **Security | AI Systems | Privacy | Cloud**
 
----
+
 
 ## 🔍 About Me
 
@@ -21,7 +21,7 @@ I’m particularly interested in:
 * ☁️ Cloud architectures and misconfigurations
 * 📡 Emerging threat models (BLE, edge-AI, covert channels)
 
----
+
 
 ## 🧠 How I Think
 
@@ -37,7 +37,7 @@ I often approach problems with:
 * “What does this expose?”
 * “How would an attacker think?”
 
----
+
 
 ## 💼 Experience
 
@@ -48,7 +48,7 @@ I often approach problems with:
 * Collaborated with cross-functional teams to debug system-level issues
 * Focused on **quality, reliability, and system behavior under failure conditions**
 
----
+
 
 ## 🚀 Featured Projects
 
@@ -58,7 +58,7 @@ I often approach problems with:
 * Reduced alert noise by **95%**
 * Designed real-time threat scoring system
 
----
+
 
 ### 📡 BLE Covert Channel (Air-Gapped Systems)
 
@@ -66,42 +66,42 @@ I often approach problems with:
 * Achieved **64× improvement over existing methods**
 * Explored detection via BLE traffic analysis
 
----
+
 
 ### 🤖 Phishing URL Detection
 
 * Built ML models achieving **99%+ F1 score**
 * Demonstrated importance of **feature engineering over deep learning**
 
----
+
 
 ### 🔐 Cloud Storage Security Framework (🚧)
 
 * Designing framework to detect and mitigate **S3 misconfigurations**
 * Focused on IAM, logging, and secure architecture
 
----
+
 
 ### 🛡️ Privacy Threat Modeling (LINDDUN)
 
 * Evaluated disaster communication systems
 * Identified privacy risks and mitigation strategies
 
----
+
 
 ### 🔍 AI Forensics (Samsung Interpreter)
 
 * Investigating forensic visibility in **on-device AI systems**
 * Focus on **evidence persistence and traceability**
 
----
+
 
 ### 🧠 EEG Signal Classification
 
 * Applied **wavelet transforms + ANN**
 * Classified seizure vs non-seizure EEG signals
 
----
+
 
 ## 🛠️ Skills & Tools
 
@@ -117,7 +117,7 @@ AWS (EC2, S3, IAM, ALB, Route 53)
 **Domains:**
 Security • Privacy • AI Systems • Cloud Architecture
 
----
+
 
 ## 🎯 What I’m Focused On
 
@@ -126,7 +126,7 @@ Security • Privacy • AI Systems • Cloud Architecture
 * System-level threat modeling
 * Understanding risks in emerging technologies
 
----
+
 
 ## 🧠 Perspective
 
@@ -141,11 +141,11 @@ AI is transforming development — but the real need is not just building system
 
 That’s where I focus.
 
----
+
 
 ## 📫 Connect
 
 * 💼 LinkedIn: https://www.linkedin.com/in/ijohndaniel/
 * 📧 Email: [ijohndaniel1@gmail.com](mailto:ijohndaniel1@gmail.com)
 
----
+
