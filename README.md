@@ -1,151 +1,149 @@
-# 👋 Hi, I'm John Daniel
+# John Daniel
 
-### 🧠 Multidisciplinary Creative Strategist
+**Security Engineering · AI Systems Assurance · Software Quality · Technology Risk**
 
-**Security | AI Systems | Privacy | Cloud**
+*Understanding systems. Challenging assumptions. Validating claims.*
 
+[Portfolio](https://john-daniel-systems-atlas.pastelelephant4.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/ijohndaniel/) · [Email](mailto:ijohdaniel1@gmail.com)
 
+---
 
-## 🔍 About Me
+## About
 
-I explore systems at the intersection of **security, AI, and real-world impact**.
+I work at the intersection of security, artificial intelligence, software engineering and systems assurance.
 
-My approach is simple:
+My background combines 3+ years of enterprise software testing with graduate-level cybersecurity engineering, security research, threat modeling and emerging technology evaluation.
 
-> *Break things. Understand them. Rebuild them better.*
+I am interested not only in how systems are built, but also in how they behave, where they fail, what risks they introduce and whether their claimed capabilities withstand independent evaluation.
 
-I’m particularly interested in:
+> Break things. Understand them. Rebuild them better.
 
-* 🔐 Security & Privacy
-* 🤖 AI system behavior and limitations
-* ☁️ Cloud architectures and misconfigurations
-* 📡 Emerging threat models (BLE, edge-AI, covert channels)
+## Background
 
+|Area|Experience|
+|---|---|
+|Education|M.S. Cyber Security Engineering, George Mason University, expected December 2026|
+|Undergraduate|B.E. Electronics and Communication Engineering|
+|Industry|3+ years in enterprise software testing|
+|Teaching|Graduate Teaching Assistant, George Mason University|
+|Certifications|CompTIA Security+, ISTQB Advanced Level Test Analyst, Microsoft Azure Fundamentals|
 
+## Selected Research & Engineering
 
-## 🧠 How I Think
+### MCP Defense Claims Audit
 
-I don’t just focus on writing code — I focus on:
+**Agentic AI Security · Security Assurance · Benchmark Engineering**
 
-* Understanding **how systems behave**
-* Identifying **what can go wrong**
-* Exploring **how they can be misused or secured**
+A collaborative research project evaluating whether open-source Model Context Protocol security tools perform according to their stated security claims.
 
-I often approach problems with:
+- Developed structured benchmark scenarios and benign test cases.
+- Evaluated static scanners and runtime security controls.
+- Investigated tool poisoning, prompt injection, data exfiltration and behavioral changes.
+- Contributed to reproducible evaluation methodologies, claims traceability and evidence-based reporting.
 
-* “What if this fails?”
-* “What does this expose?”
-* “How would an attacker think?”
+### Context-Aware Intrusion Detection
 
+**Computer Vision · Behavioral Analysis · AI Security**
 
+Combined object detection and pose analysis with contextual threat scoring to distinguish potentially suspicious behavior from ordinary activity and reduce unnecessary alerts.
 
-## 💼 Experience
+### Cloud Security Control Framework
 
-### 🧪 Software Engineer (Test Engineering) — Tech Mahindra
+**AWS · IAM · Cloud Security · Risk Assessment**
 
-* Worked on enterprise-scale systems in telecom environments
-* Performed structured root cause analysis and validation
-* Collaborated with cross-functional teams to debug system-level issues
-* Focused on **quality, reliability, and system behavior under failure conditions**
+Designed a security control framework addressing cloud misconfigurations, access governance, monitoring and architectural risks within AWS environments.
 
+### BLE Covert Channel Research
 
+**Wireless Security · Covert Channels · Threat Research**
 
-## 🚀 Featured Projects
+Investigated Bluetooth Low Energy as a potential covert communication channel in restricted environments, examining security implications and detection opportunities.
 
-### 🎯 Context-Aware Intrusion Detection (YOLO)
+### AI & Digital Forensics
 
-* Combined **object detection + pose analysis**
-* Reduced alert noise by **95%**
-* Designed real-time threat scoring system
+**Mobile Security · On-Device AI · Evidence Analysis**
 
+Investigated forensic artifacts and evidence persistence associated with mobile applications and on-device AI systems, including Samsung Interpreter.
 
+### Phishing URL Detection
 
-### 📡 BLE Covert Channel (Air-Gapped Systems)
+**Machine Learning · Threat Detection · Model Evaluation**
 
-* Designed **connection-based data exfiltration channel**
-* Achieved **64× improvement over existing methods**
-* Explored detection via BLE traffic analysis
+Explored machine learning and deep learning approaches to malicious URL classification, with emphasis on feature engineering, detection performance and model evaluation.
 
+### Privacy Threat Modeling
 
+**LINDDUN · Privacy Engineering · Systems Security**
 
-### 🤖 Phishing URL Detection
+Evaluated privacy threats in disaster communication systems and identified potential architectural and operational mitigations.
 
-* Built ML models achieving **99%+ F1 score**
-* Demonstrated importance of **feature engineering over deep learning**
+### EEG Signal Classification
 
+**Signal Processing · Neural Networks · Biomedical Engineering**
 
+Applied wavelet transforms and artificial neural networks to EEG signal classification, exploring computational approaches to seizure detection.
 
-### 🔐 Cloud Storage Security Framework (🚧)
+---
 
-* Designing framework to detect and mitigate **S3 misconfigurations**
-* Focused on IAM, logging, and secure architecture
+## Professional Experience
 
+### Tech Mahindra
 
+**Software Test Engineer — Enterprise Systems Validation**
 
-### 🛡️ Privacy Threat Modeling (LINDDUN)
+Supported enterprise telecommunications platforms for Rogers Communications, Canada.
 
-* Evaluated disaster communication systems
-* Identified privacy risks and mitigation strategies
+- Contributed to 30+ enterprise software releases.
+- Conducted functional, integration, regression and API testing.
+- Investigated system failures, backend inconsistencies and defect root causes.
+- Developed risk-based test strategies and release validation plans.
+- Provided QA sign-off and release readiness recommendations.
+- Collaborated with engineering teams, business analysts and stakeholders.
 
+**Recognition:** Best Performer in Agile Regression Testing (2022) · ACE Award (2024)
 
+### George Mason University
 
-### 🔍 AI Forensics (Samsung Interpreter)
+**Graduate Teaching Assistant**
 
-* Investigating forensic visibility in **on-device AI systems**
-* Focus on **evidence persistence and traceability**
+Supported cybersecurity engineering courses covering operating systems, cybersecurity fundamentals and secure radio-frequency systems.
 
+---
 
+## Technical Capabilities
 
-### 🧠 EEG Signal Classification
+|Domain|Capabilities|
+|---|---|
+|Security Engineering|Security controls, threat modeling, security evaluation|
+|AI Assurance|Model evaluation, agentic AI security, adversarial testing|
+|Software Quality|Test strategy, API testing, regression testing, release assurance|
+|Cloud Security|AWS, IAM, S3, EC2, security architecture|
+|Privacy & Risk|STRIDE, LINDDUN, PASTA, security risk assessment|
+|Digital Forensics|Mobile forensics, artifact analysis, evidence examination|
+|Programming & Querying|Python, SQL, foundational Bash and Java|
+|Tools|Git, Linux, Wireshark, Postman, Jira, Confluence, Selenium (coursework)|
 
-* Applied **wavelet transforms + ANN**
-* Classified seizure vs non-seizure EEG signals
+## Areas of Interest
 
+- AI security and agentic systems assurance
+- Product security and security validation
+- Technology governance and emerging risks
+- Cloud security and privacy engineering
+- Digital forensics and threat research
+- Enterprise system reliability
 
+---
 
-## 🛠️ Skills & Tools
+## Engineering Philosophy
 
-**Languages:**
-Python, SQL, Bash (foundational)
+Building a system demonstrates capability.
 
-**Systems & Tools:**
-Linux, Wireshark, Git, Postman
+Understanding its limitations, validating its behavior and evaluating its risks demonstrate engineering judgment.
 
-**Cloud:**
-AWS (EC2, S3, IAM, ALB, Route 53)
+As AI increasingly changes how technology is built, I believe the ability to question assumptions, evaluate evidence and exercise independent judgment becomes more important, not less.
 
-**Domains:**
-Security • Privacy • AI Systems • Cloud Architecture
+**Trust, but verify.**
 
+---
 
-
-## 🎯 What I’m Focused On
-
-* AI + Security + Privacy intersections
-* Cloud security & IAM governance
-* System-level threat modeling
-* Understanding risks in emerging technologies
-
-
-
-## 🧠 Perspective
-
-AI is transforming development — but the real need is not just building systems.
-
-👉 It’s understanding:
-
-* Governance
-* Privacy
-* Security
-* System behavior
-
-That’s where I focus.
-
-
-
-## 📫 Connect
-
-* 💼 LinkedIn: https://www.linkedin.com/in/ijohndaniel/
-* 📧 Email: [ijohndaniel1@gmail.com](mailto:ijohndaniel1@gmail.com)
-
-
+[Systems & Evidence — Portfolio](https://john-daniel-systems-atlas.pastelelephant4.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/ijohndaniel/) · [Contact](mailto:ijohdaniel1@gmail.com)
