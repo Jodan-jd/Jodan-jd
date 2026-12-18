@@ -22,7 +22,7 @@ I am interested not only in how systems are built, but also in how they behave, 
 
 |Area|Experience|
 |---|---|
-|Education|M.S. Cyber Security Engineering, George Mason University, expected December 2026|
+|Education|M.S. Cyber Security Engineering, George Mason University|
 |Undergraduate|B.E. Electronics and Communication Engineering|
 |Industry|3+ years in enterprise software testing|
 |Teaching|Graduate Teaching Assistant, George Mason University|
