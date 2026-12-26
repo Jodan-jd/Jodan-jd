@@ -1,14 +1,37 @@
+<div align="center">
+
 # John Daniel
 
-**Security Engineering · AI Assurance · Software Quality**
+**AI Security · Cybersecurity · Quality Assurance**
 
-I evaluate how systems behave, where they fail, and how to make them more secure and reliable. My background combines 3+ years of enterprise software testing with graduate work in cybersecurity engineering at George Mason University.
+Testing systems. Evaluating defenses. Building confidence through evidence.
 
 [Portfolio](https://john-daniel-systems-atlas.pastelelephant4.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/ijohndaniel/)
 
+</div>
+
+---
+
+I bring 3+ years of enterprise software testing experience to cybersecurity engineering and AI security research. My work connects quality assurance, threat modeling, and controlled security evaluation: understanding how systems behave, testing where they fail, and checking whether defenses deliver what they promise.
+
+My background includes graduate work in cybersecurity engineering and teaching support at George Mason University, alongside enterprise release validation at Tech Mahindra.
+
+## Featured capstone: MCP Defense Claims Audit
+
+**Agentic AI security · Security benchmarking · Test automation**
+
+Contributed to **TLDR-BM**, a team-built benchmark for evaluating security tools used with the Model Context Protocol (MCP). Developed by team TL;DR for the CYSE 690 capstone at George Mason University, the project asks whether advertised defenses work against labeled attacks while allowing legitimate activity.
+
+- **12 benchmark checks** covering tool poisoning, prompt injection, definition changes, and other scanner and runtime behaviors.
+- **Controlled evaluation harness** with Docker isolation, tool adapters, attack/benign test pairs, and independent execution logs and canary observations.
+- **Initial evaluation of five tools**, reporting detection, prevention, and disruption of legitimate work as separate outcomes.
+- **Broader research mapping 468 advertised claims across 162 tools** to the benchmark checks; this mapping is separate from executed testing.
+
+The benchmark supports evidence-based assessment for a chosen version, configuration, and workload.
+
 ## Selected projects
 
-Six projects spanning security engineering, machine learning, digital forensics, and privacy. Each repository explains the methods, available evidence, and scope of the work.
+Additional work in applied AI, cloud security, digital forensics, wireless security, and privacy engineering.
 
 | Project | Focus and deliverables |
 | --- | --- |
@@ -29,10 +52,6 @@ Supported enterprise telecommunications platforms for Rogers Communications, Can
 
 Supported cybersecurity engineering courses covering operating systems, cybersecurity fundamentals, and secure radio-frequency systems.
 
-## Current research
-
-Contributing to a collaborative **MCP Defense Claims Audit**, evaluating whether open-source Model Context Protocol security tools meet their stated claims. The work covers benchmark scenarios, static and runtime controls, prompt injection, tool poisoning, and evidence-based reporting.
-
 ## Skills
 
 | Area | Technologies and methods |
@@ -40,7 +59,8 @@ Contributing to a collaborative **MCP Defense Claims Audit**, evaluating whether
 | Programming | Python, SQL; foundational Bash and Java |
 | Security and privacy | Threat modeling, security control evaluation, STRIDE, LINDDUN, PASTA |
 | Cloud | AWS IAM, S3, EC2, cloud security architecture |
-| Software quality | Test strategy, API testing, regression testing, release validation |
+| Quality assurance | Risk-based test strategy, functional and integration testing, API testing, regression testing, release validation |
+| AI security evaluation | MCP defense benchmarking, attack/benign test design, detection and prevention analysis |
 | Investigation and tooling | Magnet AXIOM, Wireshark, Linux, Git, Postman, Jira, Confluence |
 
 ## Education and certifications
@@ -51,4 +71,4 @@ Contributing to a collaborative **MCP Defense Claims Audit**, evaluating whether
 
 ---
 
-Interested in security engineering, AI assurance, and software quality. [Connect on LinkedIn](https://www.linkedin.com/in/ijohndaniel/) to discuss my work or collaboration opportunities.
+Interested in AI security, cybersecurity, and quality assurance. [Connect on LinkedIn](https://www.linkedin.com/in/ijohndaniel/) to discuss my work or collaboration opportunities.
