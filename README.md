@@ -6,7 +6,7 @@
 
 Testing systems. Evaluating defenses. Building confidence through evidence.
 
-[Portfolio](https://john-daniel-systems-atlas.pastelelephant4.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/ijohndaniel/)
+[Portfolio](https://john-daniel-systems-atlas.pastelelephant4.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/ijohndaniel/) · [Medium](https://ijohndaniel.medium.com/)
 
 </div>
 
@@ -17,6 +17,8 @@ I bring 3+ years of enterprise software testing experience to cybersecurity engi
 My background includes graduate work in cybersecurity engineering and teaching support at George Mason University, alongside enterprise release validation at Tech Mahindra.
 
 ## Featured capstone: MCP Defense Claims Audit
+
+[Explore the project repository](https://github.com/Jodan-jd/mcp-defense-claims-audit)
 
 **Agentic AI security · Security benchmarking · Test automation**
 
@@ -41,6 +43,15 @@ Additional work in applied AI, cloud security, digital forensics, wireless secur
 | [Mobile Messaging Forensics](https://github.com/Jodan-jd/ai-forensics-samsung-interpreter) | Team study of Session, Silent Phone, Wire, and TeleGuard across Android and iOS using Magnet AXIOM and manual artifact analysis. Includes the final research paper. |
 | [Privacy Threat Modeling](https://github.com/Jodan-jd/privacy-threat-modeling-linddun) | Team assessment applying LINDDUN to a drone-assisted disaster communication system. Documents data flows, prioritized privacy risks, and proposed mitigations. |
 | [BLE Covert Channel Research](https://github.com/Jodan-jd/ble-airgap-covert-channel) | Research report examining BLE communication in air-gapped environments and detection opportunities. Includes architecture notes and context for the reported measurements. |
+
+## Writing
+
+I write about AI behavior, security boundaries, and the responsibilities that come with deploying autonomous systems.
+
+- **[When an AI Evaluation Becomes Someone Else’s Incident](https://ijohndaniel.medium.com/when-an-ai-evaluation-becomes-someone-elses-incident-1777049e5928)** — Examines the boundaries of agent authority, evaluation environments, and responsibility when actions affect external systems.
+- **[AGI Is Already Here — And We Deployed It Before We Were Ready](https://ijohndaniel.medium.com/agi-is-already-here-27058dd74bbe)** — A perspective piece questioning AI deployment readiness, human oversight, and governance.
+
+[More on Medium](https://ijohndaniel.medium.com/)
 
 ## Experience
 
