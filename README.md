@@ -1,149 +1,54 @@
 # John Daniel
 
-**Security Engineering · AI Systems Assurance · Software Quality · Technology Risk**
+**Security Engineering · AI Assurance · Software Quality**
 
-*Understanding systems. Challenging assumptions. Validating claims.*
+I evaluate how systems behave, where they fail, and how to make them more secure and reliable. My background combines 3+ years of enterprise software testing with graduate work in cybersecurity engineering at George Mason University.
 
-[Portfolio](https://john-daniel-systems-atlas.pastelelephant4.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/ijohndaniel/) · [Email](mailto:ijohdaniel1@gmail.com)
+[Portfolio](https://john-daniel-systems-atlas.pastelelephant4.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/ijohndaniel/)
 
----
+## Selected projects
 
-## About
+Six projects spanning security engineering, machine learning, digital forensics, and privacy. Each repository explains the methods, available evidence, and scope of the work.
 
-I work at the intersection of security, artificial intelligence, software engineering and systems assurance.
+| Project | Focus and deliverables |
+| --- | --- |
+| [Context-Aware Intrusion Detection](https://github.com/Jodan-jd/yolo-intrusion-detection) | Python prototype combining YOLO person detection, pose cues, and configurable zones to prioritize physical security alerts. Includes source code, a demo, and evaluation notes. |
+| [Phishing URL Detection](https://github.com/Jodan-jd/phishing-url-detection-ml) | Compares neural networks with linear baselines using 24 URL features. Includes training pipelines, reported results, and limitations of the original evaluation. |
+| [Cloud Storage Security Hardening](https://github.com/Jodan-jd/cloud-storage-security-framework) | AWS S3 lab applying STRIDE threat modeling, IAM restrictions, encryption configuration, versioning, and logging. Publishes the implementation report and assessment workflow. |
+| [Mobile Messaging Forensics](https://github.com/Jodan-jd/ai-forensics-samsung-interpreter) | Team study of Session, Silent Phone, Wire, and TeleGuard across Android and iOS using Magnet AXIOM and manual artifact analysis. Includes the final research paper. |
+| [Privacy Threat Modeling](https://github.com/Jodan-jd/privacy-threat-modeling-linddun) | Team assessment applying LINDDUN to a drone-assisted disaster communication system. Documents data flows, prioritized privacy risks, and proposed mitigations. |
+| [BLE Covert Channel Research](https://github.com/Jodan-jd/ble-airgap-covert-channel) | Research report examining BLE communication in air-gapped environments and detection opportunities. Includes architecture notes and context for the reported measurements. |
 
-My background combines 3+ years of enterprise software testing with graduate-level cybersecurity engineering, security research, threat modeling and emerging technology evaluation.
+## Experience
 
-I am interested not only in how systems are built, but also in how they behave, where they fail, what risks they introduce and whether their claimed capabilities withstand independent evaluation.
+**Tech Mahindra · Software Test Engineer**
 
-> Break things. Understand them. Rebuild them better.
+Supported enterprise telecommunications platforms for Rogers Communications, Canada, across 30+ software releases. Worked on functional, integration, regression, and API testing; investigated defects and backend inconsistencies; and contributed to risk-based validation and release readiness decisions.
 
-## Background
+**George Mason University · Graduate Teaching Assistant**
 
-|Area|Experience|
-|---|---|
-|Education|M.S. Cyber Security Engineering, George Mason University|
-|Undergraduate|B.E. Electronics and Communication Engineering|
-|Industry|3+ years in enterprise software testing|
-|Teaching|Graduate Teaching Assistant, George Mason University|
-|Certifications|CompTIA Security+, ISTQB Advanced Level Test Analyst, Microsoft Azure Fundamentals|
+Supported cybersecurity engineering courses covering operating systems, cybersecurity fundamentals, and secure radio-frequency systems.
 
-## Selected Research & Engineering
+## Current research
 
-### MCP Defense Claims Audit
+Contributing to a collaborative **MCP Defense Claims Audit**, evaluating whether open-source Model Context Protocol security tools meet their stated claims. The work covers benchmark scenarios, static and runtime controls, prompt injection, tool poisoning, and evidence-based reporting.
 
-**Agentic AI Security · Security Assurance · Benchmark Engineering**
+## Skills
 
-A collaborative research project evaluating whether open-source Model Context Protocol security tools perform according to their stated security claims.
+| Area | Technologies and methods |
+| --- | --- |
+| Programming | Python, SQL; foundational Bash and Java |
+| Security and privacy | Threat modeling, security control evaluation, STRIDE, LINDDUN, PASTA |
+| Cloud | AWS IAM, S3, EC2, cloud security architecture |
+| Software quality | Test strategy, API testing, regression testing, release validation |
+| Investigation and tooling | Magnet AXIOM, Wireshark, Linux, Git, Postman, Jira, Confluence |
 
-- Developed structured benchmark scenarios and benign test cases.
-- Evaluated static scanners and runtime security controls.
-- Investigated tool poisoning, prompt injection, data exfiltration and behavioral changes.
-- Contributed to reproducible evaluation methodologies, claims traceability and evidence-based reporting.
+## Education and certifications
 
-### Context-Aware Intrusion Detection
-
-**Computer Vision · Behavioral Analysis · AI Security**
-
-Combined object detection and pose analysis with contextual threat scoring to distinguish potentially suspicious behavior from ordinary activity and reduce unnecessary alerts.
-
-### Cloud Security Control Framework
-
-**AWS · IAM · Cloud Security · Risk Assessment**
-
-Designed a security control framework addressing cloud misconfigurations, access governance, monitoring and architectural risks within AWS environments.
-
-### BLE Covert Channel Research
-
-**Wireless Security · Covert Channels · Threat Research**
-
-Investigated Bluetooth Low Energy as a potential covert communication channel in restricted environments, examining security implications and detection opportunities.
-
-### AI & Digital Forensics
-
-**Mobile Security · On-Device AI · Evidence Analysis**
-
-Investigated forensic artifacts and evidence persistence associated with mobile applications and on-device AI systems, including Samsung Interpreter.
-
-### Phishing URL Detection
-
-**Machine Learning · Threat Detection · Model Evaluation**
-
-Explored machine learning and deep learning approaches to malicious URL classification, with emphasis on feature engineering, detection performance and model evaluation.
-
-### Privacy Threat Modeling
-
-**LINDDUN · Privacy Engineering · Systems Security**
-
-Evaluated privacy threats in disaster communication systems and identified potential architectural and operational mitigations.
-
-### EEG Signal Classification
-
-**Signal Processing · Neural Networks · Biomedical Engineering**
-
-Applied wavelet transforms and artificial neural networks to EEG signal classification, exploring computational approaches to seizure detection.
+- **M.S. Cyber Security Engineering** — George Mason University
+- **B.E. Electronics and Communication Engineering**
+- **CompTIA Security+** · **ISTQB Advanced Level Test Analyst** · **Microsoft Azure Fundamentals**
 
 ---
 
-## Professional Experience
-
-### Tech Mahindra
-
-**Software Test Engineer — Enterprise Systems Validation**
-
-Supported enterprise telecommunications platforms for Rogers Communications, Canada.
-
-- Contributed to 30+ enterprise software releases.
-- Conducted functional, integration, regression and API testing.
-- Investigated system failures, backend inconsistencies and defect root causes.
-- Developed risk-based test strategies and release validation plans.
-- Provided QA sign-off and release readiness recommendations.
-- Collaborated with engineering teams, business analysts and stakeholders.
-
-**Recognition:** Best Performer in Agile Regression Testing (2022) · ACE Award (2024)
-
-### George Mason University
-
-**Graduate Teaching Assistant**
-
-Supported cybersecurity engineering courses covering operating systems, cybersecurity fundamentals and secure radio-frequency systems.
-
----
-
-## Technical Capabilities
-
-|Domain|Capabilities|
-|---|---|
-|Security Engineering|Security controls, threat modeling, security evaluation|
-|AI Assurance|Model evaluation, agentic AI security, adversarial testing|
-|Software Quality|Test strategy, API testing, regression testing, release assurance|
-|Cloud Security|AWS, IAM, S3, EC2, security architecture|
-|Privacy & Risk|STRIDE, LINDDUN, PASTA, security risk assessment|
-|Digital Forensics|Mobile forensics, artifact analysis, evidence examination|
-|Programming & Querying|Python, SQL, foundational Bash and Java|
-|Tools|Git, Linux, Wireshark, Postman, Jira, Confluence, Selenium (coursework)|
-
-## Areas of Interest
-
-- AI security and agentic systems assurance
-- Product security and security validation
-- Technology governance and emerging risks
-- Cloud security and privacy engineering
-- Digital forensics and threat research
-- Enterprise system reliability
-
----
-
-## Engineering Philosophy
-
-Building a system demonstrates capability.
-
-Understanding its limitations, validating its behavior and evaluating its risks demonstrate engineering judgment.
-
-As AI increasingly changes how technology is built, I believe the ability to question assumptions, evaluate evidence and exercise independent judgment becomes more important, not less.
-
-**Trust, but verify.**
-
----
-
-[Systems & Evidence — Portfolio](https://john-daniel-systems-atlas.pastelelephant4.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/ijohndaniel/) · [Contact](mailto:ijohdaniel1@gmail.com)
+Interested in security engineering, AI assurance, and software quality. [Connect on LinkedIn](https://www.linkedin.com/in/ijohndaniel/) to discuss my work or collaboration opportunities.
